@@ -90,7 +90,7 @@ export default function Home() {
     />
 
     {/* Caption */}
-<p className="hero-tagline mt-00 -translate-y-15 text-base text-gray-200 md:ml-75 md:-mt-90 md:text-lg">
+<p className="hero-tagline mt-4 text-base text-gray-200 md:ml-75 md:mt-0 md:text-lg">
   Capturing the Beauty of the World
 </p>
 
