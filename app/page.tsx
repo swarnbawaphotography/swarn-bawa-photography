@@ -81,7 +81,7 @@ export default function Home() {
 
     {/* Logo */}
     <Image
-      src="/Logo/Swarn Bawa Log 4.png"
+      src="/Logo/Abby Films Gold Camera Logo.png"
       alt="Abby Films"
       width={700}
       height={260}
