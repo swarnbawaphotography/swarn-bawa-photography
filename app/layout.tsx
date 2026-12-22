@@ -14,10 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.swarnbawaphotography.com"),
-  title: "Swarn Bawa Photography | Landscape, Portrait & Architecture Photographer | Abbotsford BC",
+    metadataBase: new URL("https://www.abbyfilms.ca"),
+    title: "Abby Films | Photography & Videography | Abbotsford BC",
   description:
-  "Professional landscape, portrait and architecture photography by Swarn Bawa in Abbotsford, British Columbia. Capturing timeless images since 1999.",
+      "Abby Films offers professional photography and videography in Abbotsford, British Columbia.",
   keywords: [
   "Abbotsford photographer",
   "British Columbia photographer",
@@ -27,34 +27,37 @@ export const metadata: Metadata = {
   "Fine art photography",
   "Fraser Valley photographer",
   "Canadian photographer",
-  "Swarn Bawa Photography",
+      "Abby Films",
+    "Abbotsford videographer",
+    "Fraser Valley videography",
+    "Photography and videography",
 ],
-  authors: [{ name: "Swarn Bawa" }],
-  creator: "Swarn Bawa",
+  authors: [{ name: "Abby Films" }],
+  creator: "Abby Films",
   openGraph: {
-  title: "Swarn Bawa Photography",
+  title: "Abby Films",
   description:
-    "Landscape, portrait and architecture photography by Swarn Bawa in Abbotsford, British Columbia.",
-  url: "https://www.swarnbawaphotography.com",
-  siteName: "Swarn Bawa Photography",
+    "Professional photography and videography by Abby Films in Abbotsford, British Columbia.",
+  url: "https://www.abbyfilms.ca",
+  siteName: "Abby Films",
   locale: "en_CA",
   type: "website",
   images: [
   {
-    url: "https://www.swarnbawaphotography.com/social-preview-marina.jpg",
+   url: "https://www.abbyfilms.ca/social-preview-marina.jpg",
     width: 1200,
     height: 630,
-    alt: "Marina landscape photography by Swarn Bawa",
+   alt: "Marina landscape photography by Abby Films",
   },
 ],
 },
 twitter: {
   card: "summary_large_image",
-  title: "Swarn Bawa Photography",
+  title: "Abby Films",
   description:
-    "Landscape, portrait and architecture photography by Swarn Bawa in Abbotsford, British Columbia.",
+   "Professional photography and videography by Abby Films in Abbotsford, British Columbia.",
   images: [
-  "https://www.swarnbawaphotography.com/social-preview-marina.jpg",
+ "https://www.abbyfilms.ca/social-preview-marina.jpg",
 ],
 },
 };
@@ -93,9 +96,9 @@ export default function RootLayout({
     __html: JSON.stringify({
       "@context": "https://schema.org",
       "@type": ["ProfessionalService", "LocalBusiness"],
-      name: "Swarn Bawa Photography",
-      image: "https://swarnbawaphotography.com/images/hero/hero.jpg",
-      url: "https://swarnbawaphotography.com",
+     name: "Abby Films",
+      image: "https://www.abbyfilms.ca/images/hero/hero.jpg",
+      url: "https://www.abbyfilms.ca",
       email: "mailto:abbyfilms78@gmail.com",
       address: {
         "@type": "PostalAddress",
@@ -112,7 +115,7 @@ export default function RootLayout({
         "British Columbia",
       ],
       description:
-        "Professional landscape, portrait and architecture photography by Swarn Bawa.",
+       "Professional photography and videography by Abby Films in Abbotsford, British Columbia.",
     }),
   }}
 />
