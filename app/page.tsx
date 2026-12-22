@@ -82,7 +82,7 @@ export default function Home() {
     {/* Logo */}
     <Image
       src="/Logo/Swarn Bawa Log 4.png"
-      alt="Swarn Bawa Photography"
+      alt="Abby Films"
       width={700}
       height={260}
       priority
