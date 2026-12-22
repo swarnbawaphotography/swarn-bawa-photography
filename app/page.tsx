@@ -86,7 +86,7 @@ export default function Home() {
       width={700}
       height={260}
       priority
-      className="hero-logo brightness-125 mt-7 h-auto w-[280px] md:relative md:left-20 md:top-[-240px] md:mt-0 md:w-[700px]"
+      className="hero-logo brightness-110 mt-7 h-auto w-[280px] md:relative md:left-20 md:top-[-240px] md:mt-0 md:w-[700px]"
     />
 
     {/* Caption */}
